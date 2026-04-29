@@ -8,6 +8,35 @@
 
 ---
 
+## Obsah
+
+1. [Manažerské shrnutí](#1-manažerské-shrnutí)
+   - [1.1 Velikost a struktura modulu](#11-velikost-a-struktura-modulu)
+   - [1.2 Licenční dopad](#12-licenční-dopad)
+2. [Metodika](#2-metodika)
+   - [2.1 Lokální vývojové prostředí](#21-lokální-vývojové-prostředí)
+   - [2.2 Reprodukční postupy](#22-reprodukční-postupy)
+   - [2.3 Metodologická poznámka — rozlišení Run Manually vs. cron worker](#23-metodologická-poznámka--rozlišení-run-manually-vs-cron-worker)
+   - [2.4 Co tento audit neobsahuje](#24-co-tento-audit-neobsahuje)
+3. [Ověřené nálezy](#3-ověřené-nálezy)
+   - [3.1 Generování PDF reportu selhává v Odoo cron workeru](#31-generování-pdf-reportu-selhává-v-odoo-cron-workeru)
+   - [3.2 Modul není připraven na lokalizaci](#32-modul-není-připraven-na-lokalizaci)
+   - [3.3 Nekonzistentní cesta k obrázku produktu mezi UI a reportem](#33-nekonzistentní-cesta-k-obrázku-produktu-mezi-ui-a-reportem)
+   - [3.4 Velikost obrázků v PDF reportu](#34-velikost-obrázků-v-pdf-reportu)
+   - [3.5 UI nereaguje na změnu nastavení do refreshe](#35-ui-nereaguje-na-změnu-nastavení-do-refreshe)
+4. [Bezpečnostní posouzení](#4-bezpečnostní-posouzení)
+   - [4.1 Rozsah posouzení](#41-rozsah-posouzení)
+   - [4.2 Provedené kontroly a výsledky](#42-provedené-kontroly-a-výsledky)
+   - [4.3 Co toto posouzení neobsahuje](#43-co-toto-posouzení-neobsahuje)
+5. [Indikátory zralosti dodavatele](#5-indikátory-zralosti-dodavatele)
+6. [Životní cyklus a perspektiva migrace na novou verzi Odoo](#6-životní-cyklus-a-perspektiva-migrace-na-novou-verzi-odoo)
+   - [6.1 Cybrosys release cyklus](#61-cybrosys-release-cyklus)
+   - [6.2 Praktický dopad pro klienta](#62-praktický-dopad-pro-klienta)
+   - [6.3 Doporučení](#63-doporučení)
+7. [Závěr](#7-závěr)
+
+---
+
 ## 1. Manažerské shrnutí
 
 Modul `sale_product_image` přidává obrázky produktů do řádků prodejních objednávek a do PDF reportů. V interaktivním provozu, kdy uživatel kliká v prohlížeči, modul funguje a splňuje deklarovanou funkcionalitu.
