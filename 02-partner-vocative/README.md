@@ -2,7 +2,7 @@
 
 **Adresát:** Vedení Origamis s.r.o.  
 **Datum:** 2026-04-29  
-**Verze:** 3  
+**Verze:** 4  
 **Zpracoval:** Roman Viktor Dvořák  
 
 ---
@@ -12,10 +12,39 @@
 1. [Plné znění zadání](#1-plné-znění-zadání)
 2. [Manažerské shrnutí](#2-manažerské-shrnutí)
 3. [Katalog bezpečnostních rizik](#3-katalog-bezpečnostních-rizik)
+   - [3.1 Exfiltrace osobních údajů na třetí stranu](#31-exfiltrace-osobních-údajů-na-třetí-stranu)
+   - [3.2 Žádný rate limiting na straně klienta](#32-žádný-rate-limiting-na-straně-klienta)
+   - [3.3 Důvěryhodnost odpovědí z API](#33-důvěryhodnost-odpovědí-z-api)
+   - [3.4 MITM riziko](#34-mitm-riziko)
+   - [3.5 Logování citlivých dat](#35-logování-citlivých-dat)
+   - [3.6 Persistence kompromitované odpovědi](#36-persistence-kompromitované-odpovědi)
+   - [3.7 Žádný incident response plan](#37-žádný-incident-response-plan)
+   - [3.8 Supply chain attack vector](#38-supply-chain-attack-vector)
+   - [3.9 Compliance s normami klienta (ISO 27001, NIS2, SOC 2)](#39-compliance-s-normami-klienta-iso-27001-nis2-soc-2)
+   - [3.10 Žádné zónové oddělení](#310-žádné-zónové-oddělení)
+   - [3.11 Žádný monitoring a alerting](#311-žádný-monitoring-a-alerting)
 4. [Katalog designových antipatternů](#4-katalog-designových-antipatternů)
+   - [4.1 Vendor lock-in](#41-vendor-lock-in)
+   - [4.2 Single point of failure](#42-single-point-of-failure)
+   - [4.3 Synchronní externí volání v user-facing path](#43-synchronní-externí-volání-v-user-facing-path)
+   - [4.4 Skryté náklady / past zkušebního prototypu](#44-skryté-náklady--past-zkušebního-prototypu)
+   - [4.5 Předčasná integrace](#45-předčasná-integrace)
+   - [4.6 Síťová závislost pro statická data](#46-síťová-závislost-pro-statická-data)
+   - [4.7 Reinventing the wheel by outsourcing](#47-reinventing-the-wheel-by-outsourcing)
+   - [4.8 Kritická funkčnost na infrastruktuře side-projektu](#48-kritická-funkčnost-na-infrastruktuře-side-projektu)
+   - [4.9 Žádná verzovací strategie](#49-žádná-verzovací-strategie)
+   - [4.10 GDPR / data residency oblivion](#410-gdpr--data-residency-oblivion)
+   - [4.11 Žádná fallback strategie](#411-žádná-fallback-strategie)
+   - [4.12 Funkce ošetřená jako služba](#412-funkce-ošetřená-jako-služba)
+   - [4.13 Chybějící dekompozice problému](#413-chybějící-dekompozice-problému)
+   - [4.14 Solution looking for a problem](#414-solution-looking-for-a-problem)
 5. [Skutečný problém klienta](#5-skutečný-problém-klienta)
 6. [Doporučená reformulace zadání](#6-doporučená-reformulace-zadání)
+   - [6.1 Klíčová změna: lokální řešení místo externího API](#61-klíčová-změna-lokální-řešení-místo-externího-api)
+   - [6.2 Datový model nezávislý na poskytovateli](#62-datový-model-nezávislý-na-poskytovateli)
 7. [Doporučení pro Origamis](#7-doporučení-pro-origamis)
+   - [7.1 Varianta B: Implementace dle zadání s plným ošetřením rizik](#71-varianta-b-implementace-dle-zadání-s-plným-ošetřením-rizik)
+   - [7.2 Varianta C: Reformulace zadání](#72-varianta-c-reformulace-zadání)
 8. [Co tato verze neobsahuje](#8-co-tato-verze-neobsahuje)
 
 ---
