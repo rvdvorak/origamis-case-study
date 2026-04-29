@@ -3,7 +3,7 @@
 **Předmět:** Externí Odoo modul `sale_product_image` v18.0.1.0.1 od Cybrosys Technologies  
 **Adresát:** Vedení Origamis s.r.o.  
 **Datum:** 2026-04-29  
-**Verze auditu:** 8  
+**Verze auditu:** 9  
 **Zpracoval:** Roman Viktor Dvořák  
 
 ---
