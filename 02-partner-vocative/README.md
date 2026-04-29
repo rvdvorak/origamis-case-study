@@ -80,7 +80,7 @@ Klient s velkou pravděpodobností nemá realistické vnímání komplexity toho
 
 Reálný problém klienta navíc není „skloňování jmen“. Reálný problém je **personalizovaná komunikace zvyšující konverzi**. Skloňování je pouze jeden z mnoha technických prostředků, jak toho dosáhnout – a v navržené podobě prostředek nejméně vhodný.
 
-**Doporučujeme zadání nepřijímat v současné podobě a vyjednat se zákazníkem reformulaci.** Pokud zákazník na reformulaci přistoupí, problém je realizovatelný za rozumnou cenu. Pokud zákazník trvá na původním zadání, je tento projekt rizikový a Origamis by jej neměl přijímat.
+**Doporučujeme zadání nepřijímat v současné podobě a vyjednat se zákazníkem reformulaci.** Pokud zákazník na reformulaci přistoupí, problém je řešitelný za rozumnou cenu. Pokud zákazník trvá na původním zadání, je tento projekt rizikový a Origamis by jej neměl přijímat.
 
 | Kategorie | Hodnocení |
 |---|---|
