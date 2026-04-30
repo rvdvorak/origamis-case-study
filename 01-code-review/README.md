@@ -1,4 +1,4 @@
-# Audit kvality modulu `sale_product_image`
+# Audit kvality Odoo modulu `sale_product_image`
 
 **Předmět:** Externí Odoo modul `sale_product_image` v18.0.1.0.1 od Cybrosys Technologies  
 **Adresát:** Vedení Origamis s.r.o.  
