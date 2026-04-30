@@ -6,7 +6,7 @@ externího partnera pro implementaci ERP systémů (duben 2026).
 ## Obsah
 
 ### [01-code-review/](./01-code-review/)
-Audit modulu `sale_product_image` od Cybrosys Technologies. Posouzení
+Audit Odoo modulu `sale_product_image` od Cybrosys Technologies. Posouzení
 kvality kódu, výkonu, bezpečnosti a doporučení pro nasazení v klientském
 prostředí. Výstup ve formátu strukturovaného technického reportu.
 
