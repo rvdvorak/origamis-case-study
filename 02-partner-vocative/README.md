@@ -1,4 +1,4 @@
-# Předimplementační analýza modulu `partner_vocative`
+# Předimplementační analýza vlastního Odoo modulu `partner_vocative`
 
 **Adresát:** Vedení Origamis s.r.o.  
 **Datum:** 2026-04-29  
@@ -100,7 +100,7 @@ Každé jméno z kontaktní databáze klienta se posílá na `sklonovani-jmen.cz
 
 ### 3.2 Žádný rate limiting na straně klienta
 
-ERP může volat API neomezeně. Pokud útočník (nebo bug v modulu, např. nekonečná smyčka v *compute* poli) vyvolá smyčku volající API tisíckrát za minutu, vyčerpá se kvóta, modul přestane fungovat a v krajním případě může provozovatel účet zablokovat. Neexistuje žádný cost cap, žádný kruhový jistič (circuit breaker), žádný throttling.
+ERP může volat API neomezeně. Pokud útočník (nebo bug v modulu, např. nekonečná smyčka v *compute* poli) vyvolá smyčku volající API tisíckrát za minutu, vyčerpá se kvóta, modul přestane fungovat a v krajním případě může provozovatel účet zablokovat. Neexistuje žádný cost cap, žádný okruhový jistič (circuit breaker), žádný throttling.
 
 ### 3.3 Důvěryhodnost odpovědí z API
 
